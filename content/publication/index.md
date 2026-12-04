@@ -1,22 +1,25 @@
 ---
-title: Publication
+title: Shawn David S. Domingo
 tags:
-  - status/draft
+  - type/home
 ---
 
-This is my Personal Knowledge System (PKS): an index-focused notebook for fast search, cross-referencing and retrieval of terms, concepts, tools and commands from my IT courses.
+BS Information Technology student at New Era University, based in Norzagaray, Bulacan. This site is my digital portfolio and my Personal Knowledge System (PKS).
 
-## How the index works
+## $ featured projects
 
-Every entry follows the same pattern:
+- [[portfolio/capibara|cAPIbara: Your Handy Capybara]]: URL shortener, email and SMS, and fake data generator tool. Python, PySide6.
+- [[portfolio/simple-inventory|Simple Inventory and Price System]]: items and their prices with logs and details. Flutter, SQLite.
+- [[portfolio/hopehrs|Human Resource Management System (HopeHRS)]]: HRMS for Hope, a fictional company. Vite + React, Tailwind CSS.
 
-1. **Definition:** what the term means.
-2. **Syntax / usage:** how it is written or used.
-3. **Lab application:** where I actually used it, linked to a lab note.
+See all 8 projects in the [[portfolio/index|Portfolio]].
 
-Entries link to their parent concept and to related terms. The links work in both directions: each note shows a "Linked from" list at the bottom, and the graph on the right shows how notes connect.
+## $ explore
 
-## Current status
-
-- [[publication/index-drafts|Index drafts]] [DRAFT]: work-in-progress entries, one section per course.
-- A-Z index, glossary, topic map, concepts and labs: [PLACEHOLDER] not built yet.
+- [[about|About me]]
+- [[skills|Skills]]
+- [[portfolio/index|Portfolio]]
+- [[publication/index|PKS Publication]]: my index-focused knowledge notebook
+- [[education|Education]]
+- [[experience|Experience]]
+- [[contact|Contact]]
