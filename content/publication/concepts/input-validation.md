@@ -22,4 +22,4 @@ def get_number(prompt):
 
 **Lab application:** [[publication/labs/python-calculator-cli|Python Calculator Application (CLI)]] -- validated menu choices and numeric input. [[publication/labs/student-grade-evaluation-python|Student Grade Evaluation System]] -- rejected blank names, non-numeric entries, and grades below 0 or above 100.
 **Parent concept:** [[publication/concepts/exception-handling|Exception Handling]]
-**Related:** [[publication/concepts/exception-handling|Exception Handling]]
+**Related:** [[publication/concepts/exception-handling|Exception Handling]], [[publication/concepts/input-validation-security|Input Validation (Security)]]

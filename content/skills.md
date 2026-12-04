@@ -4,27 +4,38 @@ tags:
   - type/page
 ---
 
-I am still learning all of these.
+## $ web development
+
+HTML, CSS, JavaScript, TypeScript, Node.js
+
+## $ application development
+
+Java, Python, Flutter
+
+## $ database management
+
+DB2 SQL, MySQL, PostgreSQL, MongoDB
+
+## $ hard skills
+
+Computer Systems Servicing, Networking
+
+## $ applications and tools
+
+Microsoft Office, Figma, Visual Studio Code, Eclipse, IntelliJ IDEA
 
 ## $ still learning
 
-**Web development:** HTML, CSS, JavaScript, TypeScript, Node.js, React
-
-**Application development:** Java, Python, Flutter, C++
-
-**Database management:** DB2 SQL, MySQL, PostgreSQL, MongoDB
-
-**Hard skills:** Computer Systems Servicing, Networking, Cybersecurity Basics
-
-**Applications and tools:** Microsoft Office, Figma, Visual Studio Code, Eclipse, IntelliJ IDEA, Adobe Photoshop, Git/GitHub, Google Cloud
+React, C++, Cybersecurity Basics, Adobe Photoshop, Git/GitHub, Google Cloud
 
 ## $ skills in the PKS
 
 These skills have a lab and an index entry:
 
 - **DB2 SQL:** [[publication/concepts/stored-procedure|Stored Procedure]], [[publication/concepts/user-defined-function|User-Defined Function]], [[publication/concepts/sql-view|SQL View]], [[publication/concepts/cursor|Cursor]], [[publication/concepts/left-join|LEFT JOIN]]
-- **Python:** [[publication/concepts/exception-handling|Exception Handling]], [[publication/concepts/input-validation|Input Validation]], [[publication/concepts/class|Class]]
+- **Python:** [[publication/concepts/exception-handling|Exception Handling]], [[publication/concepts/input-validation|Input Validation]], [[publication/concepts/class|Class]], [[publication/concepts/function|Function]], [[publication/concepts/for-loop|for Loop]], [[publication/concepts/list|List]]
 - **Java:** [[publication/concepts/binary-search|Binary Search]], [[publication/concepts/encapsulation|Encapsulation]], [[publication/concepts/constructor-overloading|Constructor Overloading]], [[publication/concepts/switch-statement|Switch Statement]]
+- **Cybersecurity (coursework):** [[publication/concepts/cia-triad|CIA Triad]], [[publication/concepts/penetration-testing|Penetration Testing]], [[publication/concepts/os-command-injection|OS Command Injection]], [[publication/concepts/burp-suite|Burp Suite]], [[publication/concepts/encryption|Encryption]]
 - **Flutter:** [[publication/concepts/flutter-widget|Flutter Widget]]
 
 ---

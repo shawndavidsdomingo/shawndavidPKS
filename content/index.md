@@ -18,9 +18,9 @@ See all 8 projects in the [[portfolio/index|Portfolio]].
 
 ## $ latest index entries
 
-- [[publication/concepts/stored-procedure|Stored Procedure]]
-- [[publication/concepts/exception-handling|Exception Handling]]
-- [[publication/concepts/binary-search|Binary Search]]
+- [[publication/concepts/cia-triad|CIA Triad]]
+- [[publication/concepts/penetration-testing|Penetration Testing]]
+- [[publication/concepts/os-command-injection|OS Command Injection]]
 
 See the [[publication/az-index|A-Z Index]], [[publication/glossary|Glossary]] and [[publication/topic-map|Topic Map]].
 

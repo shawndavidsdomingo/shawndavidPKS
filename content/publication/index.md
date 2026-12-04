@@ -22,19 +22,17 @@ My Personal Knowledge System (PKS): an index-focused notebook for fast search, c
 
 ## $ concepts
 
-- [[publication/concepts/binary-search|Binary Search]]
-- [[publication/concepts/class|Class]]
-- [[publication/concepts/constructor-overloading|Constructor Overloading]]
-- [[publication/concepts/cursor|Cursor]]
-- [[publication/concepts/encapsulation|Encapsulation]]
-- [[publication/concepts/exception-handling|Exception Handling]]
-- [[publication/concepts/flutter-widget|Flutter Widget]]
-- [[publication/concepts/input-validation|Input Validation]]
-- [[publication/concepts/left-join|LEFT JOIN]]
-- [[publication/concepts/sql-view|SQL View]]
-- [[publication/concepts/stored-procedure|Stored Procedure]]
-- [[publication/concepts/switch-statement|Switch Statement]]
-- [[publication/concepts/user-defined-function|User-Defined Function]]
+126 finished concept notes, each with a definition, syntax or usage, and a lab application where I have one. Browse them in the [[publication/az-index|A-Z Index]], the [[publication/glossary|Glossary]] or the [[publication/topic-map|Topic Map]].
+
+- Information Assurance and Security 1: 113 notes (security, cryptography, cloud, web security, Python basics)
+- Information Management 1 (Lab): 5 notes (database objects in Db2)
+- SIA 1: 3 notes (Python)
+- OOP: 2 notes (Java)
+- Fundamentals of Programming, DSA, Applications Development: 1 note each
+
+## $ course notes
+
+- [[publication/ias-1/index|Information Assurance and Security 1]]: six modules of lecture notes with their key terms
 
 ## $ labs
 
@@ -45,6 +43,8 @@ My Personal Knowledge System (PKS): an index-focused notebook for fast search, c
 - [[publication/labs/personal-profile-flutter|Personal Profile Mobile Application (Flutter)]]
 - [[publication/labs/student-records-sorting-searching|Student Records System: Sorting and Searching Algorithms]]
 - [[publication/labs/cellphone-store-pos-java|Cellphone Store POS and Installment Calculator (Java)]]
+- [[publication/labs/python-fundamentals|Python Fundamentals (Lab)]]
+- [[publication/labs/dvwa-command-injection|DVWA Command Injection with Burp Suite]]
 
 ---
 
