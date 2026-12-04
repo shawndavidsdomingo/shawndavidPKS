@@ -24,6 +24,7 @@ Overview of finished entries grouped by area, with the lab that backs each one. 
   - [[publication/concepts/input-validation|Input Validation]]
   - Course: SIA 1
   - Lab: [[publication/labs/python-calculator-cli|Python Calculator Application (CLI)]]
+  - Post: [[blog/python-calculator-exception-handling|Exception handling and input validation in a Python CLI calculator]]
 - [[publication/concepts/switch-statement|Switch Statement]]
   - Course: Fundamentals of Programming
   - Lab: [[publication/labs/cellphone-store-pos-java|Cellphone Store POS]]

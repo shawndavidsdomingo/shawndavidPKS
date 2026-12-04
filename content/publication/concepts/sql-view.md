@@ -37,4 +37,5 @@ GROUP BY transNo;
 ```
 
 **Lab application:** [[publication/labs/lab-7-stored-procedures-udf|Lab Assignment 7]] -- two views feed `PAYMENT_SHORT`, so the pricing logic is written once.
+**Parent concept:** [[publication/concepts/stored-procedure|Stored Procedure]]
 **Related:** [[publication/concepts/stored-procedure|Stored Procedure]], [[publication/concepts/left-join|LEFT JOIN]], [[publication/concepts/user-defined-function|User-Defined Function]]

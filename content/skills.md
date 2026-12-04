@@ -4,29 +4,19 @@ tags:
   - type/page
 ---
 
-## $ web development
-
-HTML, CSS, JavaScript, TypeScript, Node.js
-
-## $ application development
-
-Java, Python, Flutter
-
-## $ database management
-
-DB2 SQL, MySQL, PostgreSQL, MongoDB
-
-## $ hard skills
-
-Computer Systems Servicing, Networking
-
-## $ applications and tools
-
-Microsoft Office, Figma, Visual Studio Code, Eclipse, IntelliJ IDEA
+I am still learning all of these.
 
 ## $ still learning
 
-React, C++, Cybersecurity Basics, Adobe Photoshop, Git/GitHub, Google Cloud
+**Web development:** HTML, CSS, JavaScript, TypeScript, Node.js, React
+
+**Application development:** Java, Python, Flutter, C++
+
+**Database management:** DB2 SQL, MySQL, PostgreSQL, MongoDB
+
+**Hard skills:** Computer Systems Servicing, Networking, Cybersecurity Basics
+
+**Applications and tools:** Microsoft Office, Figma, Visual Studio Code, Eclipse, IntelliJ IDEA, Adobe Photoshop, Git/GitHub, Google Cloud
 
 ## $ skills in the PKS
 

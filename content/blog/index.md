@@ -6,6 +6,7 @@ tags:
 
 ## $ posts
 
+- [[blog/python-calculator-exception-handling|Exception handling and input validation in a Python CLI calculator]]: the SIA 1 calculator lab.
 - [[blog/stored-procedures-views-udf-db2|Stored procedures, views and a UDF in Db2]]: Lab Assignment 7 on IBM Db2 on Cloud.
 
 ---

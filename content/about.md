@@ -16,6 +16,11 @@ I'm a BS Information Technology student at New Era University with a strong inte
 - **Program:** Bachelor of Science in Information Technology
 - **School:** New Era University
 - **Location:** Norzagaray, Bulacan
+- **TESDA:** Passed National Certificate II in Computer Systems Servicing (see [[education|certificates]])
+
+## $ career goal
+
+I want to become a cybersecurity professional and a network engineer, like the engineers at Cisco.
 
 ## $ personal strengths
 

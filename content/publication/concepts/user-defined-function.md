@@ -18,4 +18,5 @@ v.total_sales - GET_TOTAL_PAYMENT(s.transNo) AS "Difference"
 ```
 
 **Lab application:** [[publication/labs/lab-7-stored-procedures-udf|Lab Assignment 7]] -- `GET_TOTAL_PAYMENT` sums `amount` from the `PAYMENT` table for a transaction number and returns 0.00 if the sum is NULL. `GET_TOTAL_PAYMENT('TR000022')` returned 5410.45.
+**Parent concept:** [[publication/concepts/stored-procedure|Stored Procedure]]
 **Related:** [[publication/concepts/stored-procedure|Stored Procedure]], [[publication/concepts/sql-view|SQL View]]

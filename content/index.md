@@ -26,7 +26,7 @@ See the [[publication/az-index|A-Z Index]], [[publication/glossary|Glossary]] an
 
 ## $ latest blog post
 
-- [[blog/stored-procedures-views-udf-db2|Stored procedures, views and a UDF in Db2]]
+- [[blog/python-calculator-exception-handling|Exception handling and input validation in a Python CLI calculator]]
 
 ## $ explore
 

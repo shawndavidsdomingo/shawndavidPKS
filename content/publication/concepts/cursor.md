@@ -26,4 +26,5 @@ OPEN payment_cursor;
 ```
 
 **Lab application:** [[publication/labs/lab-7-stored-procedures-udf|Lab Assignment 7]] -- `PAYMENT_SHORT` (declared with `DYNAMIC RESULT SETS 1`) opens `payment_cursor` and returns 124 transaction records.
+**Parent concept:** [[publication/concepts/stored-procedure|Stored Procedure]]
 **Related:** [[publication/concepts/stored-procedure|Stored Procedure]]

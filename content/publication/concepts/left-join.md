@@ -16,4 +16,5 @@ LEFT JOIN customer c ON s.custNo = c.custNo
 ```
 
 **Lab application:** [[publication/labs/lab-7-stored-procedures-udf|Lab Assignment 7]] -- `DISPLAYTRANS` joins `SALES`, `SALESDETAIL`, and `PRODUCT` with `LEFT JOIN`. `PAYMENT_SHORT` and the views use the same join, with explicit `ON` conditions and no cross joins in `WHERE`.
+**Parent concept:** [[publication/concepts/stored-procedure|Stored Procedure]]
 **Related:** [[publication/concepts/sql-view|SQL View]], [[publication/concepts/stored-procedure|Stored Procedure]]

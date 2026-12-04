@@ -51,3 +51,7 @@ def get_number(prompt):
 
 - [[publication/concepts/exception-handling|Exception Handling]]
 - [[publication/concepts/input-validation|Input Validation]]
+
+---
+
+Written up as a post: [[blog/python-calculator-exception-handling|Exception handling and input validation in a Python CLI calculator]].
