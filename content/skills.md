@@ -1,0 +1,42 @@
+---
+title: Skills
+tags:
+  - type/page
+---
+
+## $ web development
+
+HTML, CSS, JavaScript, TypeScript, Node.js
+
+## $ application development
+
+Java, Python, Flutter
+
+## $ database management
+
+DB2 SQL, MySQL, PostgreSQL, MongoDB
+
+## $ hard skills
+
+Computer Systems Servicing, Networking
+
+## $ applications and tools
+
+Microsoft Office, Figma, Visual Studio Code, Eclipse, IntelliJ IDEA
+
+## $ still learning
+
+React, C++, Cybersecurity Basics, Adobe Photoshop, Git/GitHub, Google Cloud
+
+## $ skills in the PKS
+
+These skills have a lab and an index entry:
+
+- **DB2 SQL:** [[publication/concepts/stored-procedure|Stored Procedure]], [[publication/concepts/user-defined-function|User-Defined Function]], [[publication/concepts/sql-view|SQL View]], [[publication/concepts/cursor|Cursor]], [[publication/concepts/left-join|LEFT JOIN]]
+- **Python:** [[publication/concepts/exception-handling|Exception Handling]], [[publication/concepts/input-validation|Input Validation]], [[publication/concepts/class|Class]]
+- **Java:** [[publication/concepts/binary-search|Binary Search]], [[publication/concepts/encapsulation|Encapsulation]], [[publication/concepts/constructor-overloading|Constructor Overloading]], [[publication/concepts/switch-statement|Switch Statement]]
+- **Flutter:** [[publication/concepts/flutter-widget|Flutter Widget]]
+
+---
+
+See these used in my [[portfolio/index|projects]] and my [[portfolio/figma-designs|Figma designs]].

@@ -23,7 +23,6 @@ export const defaultContentPageLayout: PageLayout = {
       showCurrentPage: true,
     }),
     Component.ArticleTitle(),
-    Component.ContentMeta(),
     Component.TagList(),
   ],
   left: [
@@ -49,7 +48,6 @@ export const defaultListPageLayout: PageLayout = {
       showCurrentPage: true,
     }),
     Component.ArticleTitle(),
-    Component.ContentMeta(),
   ],
   left: [
     Component.PageTitle(),

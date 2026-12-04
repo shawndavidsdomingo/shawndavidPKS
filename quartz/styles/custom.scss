@@ -22,7 +22,6 @@ body {
 .graph,
 .search,
 footer,
-.content-meta,
 .tags {
   font-family: var(--codeFont);
 }
@@ -38,11 +37,23 @@ footer,
   margin-right: 0.5rem;
 }
 
-/* "$" prompt on section labels inside notes */
-article h2::before {
-  content: "$ ";
-  color: var(--tertiary);
-  font-family: var(--codeFont);
+/* Section labels: the "$ " prompt is written in each note's h2 text,
+   so no "$" is added here (it caused a double "$ $"). */
+
+/* Dates are shown for projects only (written inside the project pages),
+   so the date next to entries in folder and tag lists is hidden. */
+.page-listing .meta {
+  display: none;
+}
+
+/* Profile photo: circle with a cyan border */
+article img[src*="profile"] {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--secondary);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--secondary) 15%, transparent);
 }
 
 /* Status chips (tags such as status/draft and status/done) */
