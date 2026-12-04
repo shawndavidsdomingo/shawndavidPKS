@@ -1,28 +1,51 @@
 ---
-title: Portfolio
+title: PKS Publication
 tags:
-  - type/page
+  - type/index
 ---
 
-Eight projects, newest first. Each project has its own page with the stack, my role and what I built. My Figma designs are listed separately below.
+My Personal Knowledge System (PKS): an index-focused notebook for fast search, cross-referencing and retrieval. Every finished entry has a definition, syntax or usage, and a hands-on lab application.
 
-## $ projects
+## $ how the index works
 
-| Project | Date | Team | Stack |
-| ------- | ---- | ---- | ----- |
-| [[portfolio/simple-inventory\|Simple Inventory and Price System]] | Nov 2026 | Solo | Flutter, SQLite |
-| [[portfolio/capibara\|cAPIbara: Your Handy Capybara]] | Nov 2026 | Group | Python, PySide6 |
-| [[portfolio/capybudget\|CapyBudget]] | Nov 2026 | Group | Flutter |
-| [[portfolio/edutrack\|EduTrack]] | Nov 2026 | Group (project lead) | Java with GUI |
-| [[portfolio/quiz-miss\|Quiz-Miss: Online Quiz App]] | May 2026 | Group of 5 (project lead) | React Native, Expo, Supabase |
-| [[portfolio/hopehrs\|Human Resource Management System (HopeHRS)]] | May 2026 | Group (project lead) | Vite + React, Tailwind CSS |
-| [[portfolio/neulib\|Library Management System (NEULib)]] | Mar 2026 | Solo | Firebase, Next.js, TypeScript, Tailwind CSS |
-| [[portfolio/taskflow\|TaskFlow]] | Nov 2025 | Group (project lead) | Node.js, Express, MySQL |
+1. Each term has its own note under `concepts/`, with a definition, syntax and a link to the lab where I used it.
+2. Each lab has its own page under `labs/`, with the code and results, and links back to the concepts it used.
+3. Notes link to each other, and every note lists the pages that link to it under "Backlinks".
+4. Unfinished entries stay on [[publication/index-drafts|Index Drafts]] until they are done.
 
-## $ ui/ux designs
+## $ find an entry
 
-- [[portfolio/figma-designs|UI/UX Designs (Figma)]]: five website designs made in Figma.
+- [[publication/az-index|A-Z Index]]: every finished term, with alternate names
+- [[publication/glossary|Glossary]]: short definitions
+- [[publication/topic-map|Topic Map]]: terms grouped by area
+- [[publication/index-drafts|Index Drafts]]: work in progress
+
+## $ concepts
+
+- [[publication/concepts/binary-search|Binary Search]]
+- [[publication/concepts/class|Class]]
+- [[publication/concepts/constructor-overloading|Constructor Overloading]]
+- [[publication/concepts/cursor|Cursor]]
+- [[publication/concepts/encapsulation|Encapsulation]]
+- [[publication/concepts/exception-handling|Exception Handling]]
+- [[publication/concepts/flutter-widget|Flutter Widget]]
+- [[publication/concepts/input-validation|Input Validation]]
+- [[publication/concepts/left-join|LEFT JOIN]]
+- [[publication/concepts/sql-view|SQL View]]
+- [[publication/concepts/stored-procedure|Stored Procedure]]
+- [[publication/concepts/switch-statement|Switch Statement]]
+- [[publication/concepts/user-defined-function|User-Defined Function]]
+
+## $ labs
+
+- [[publication/labs/lab-7-stored-procedures-udf|Lab Assignment 7: Stored Procedures and UDF]]
+- [[publication/labs/python-calculator-cli|Python Calculator Application (CLI)]]
+- [[publication/labs/student-grade-evaluation-python|Object-Oriented Student Grade Evaluation System (CLI)]]
+- [[publication/labs/encapsulation-constructor-overloading-java|Encapsulation and Constructor Overloading (Java)]]
+- [[publication/labs/personal-profile-flutter|Personal Profile Mobile Application (Flutter)]]
+- [[publication/labs/student-records-sorting-searching|Student Records System: Sorting and Searching Algorithms]]
+- [[publication/labs/cellphone-store-pos-java|Cellphone Store POS and Installment Calculator (Java)]]
 
 ---
 
-Back to [[index|Home]]. See also [[experience|Experience]] and [[skills|Skills]].
+Back to [[index|Home]]. Related: [[blog/index|Blog]].
