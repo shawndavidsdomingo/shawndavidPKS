@@ -3,7 +3,7 @@ import * as Plugin from "./quartz/plugins"
 
 /**
  * Quartz 4 configuration for the PKS Publication & Blog.
- * Theme colors and fonts are changed in the next step (theme).
+ * Theme: cybersecurity / networking (near-black navy, terminal green + cyan).
  */
 const config: QuartzConfig = {
   configuration: {
@@ -20,30 +20,34 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Schibsted Grotesk",
+        header: "JetBrains Mono",
         body: "Source Sans Pro",
-        code: "IBM Plex Mono",
+        code: "JetBrains Mono",
       },
       colors: {
+        // Light mode (optional): cool white, deep teal links, dark green accents
         lightMode: {
-          light: "#faf8f8",
-          lightgray: "#e5e5e5",
-          gray: "#b8b8b8",
-          darkgray: "#4e4e4e",
-          dark: "#2b2b2b",
-          secondary: "#284b63",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
+          light: "#f4f7fb",
+          lightgray: "#d5dde8",
+          gray: "#5b6b82",
+          darkgray: "#2b3a4f",
+          dark: "#0b1220",
+          secondary: "#0a6c80",
+          tertiary: "#1a7f4b",
+          highlight: "rgba(10, 108, 128, 0.12)",
+          textHighlight: "#ffd54f88",
         },
+        // Dark mode (the main look): near-black navy, cyan links, terminal green
         darkMode: {
-          light: "#161618",
-          lightgray: "#393639",
-          gray: "#646464",
-          darkgray: "#d4d4d4",
-          dark: "#ebebec",
-          secondary: "#7b97aa",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
+          light: "#0b1220",
+          lightgray: "#1f2d44",
+          gray: "#8a9bb3",
+          darkgray: "#c9d4e5",
+          dark: "#eaf2ff",
+          secondary: "#22d3ee",
+          tertiary: "#3ddc84",
+          highlight: "rgba(34, 211, 238, 0.12)",
+          textHighlight: "#ffb70066",
         },
       },
     },

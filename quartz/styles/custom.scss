@@ -1,3 +1,96 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+/* PKS theme: cybersecurity / networking terminal look.
+   Colors come from the Quartz theme variables set in quartz.config.ts
+   (--light, --lightgray, --gray, --darkgray, --dark, --secondary, --tertiary). */
+
+/* Faint network grid behind the page */
+body {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--secondary) 7%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--secondary) 7%, transparent) 1px, transparent 1px);
+  background-size: 36px 36px;
+  background-attachment: fixed;
+}
+
+/* Monospace for navigation-type elements */
+.page-title,
+.breadcrumb-container,
+.explorer,
+.toc,
+.backlinks,
+.graph,
+.search,
+footer,
+.content-meta,
+.tags {
+  font-family: var(--codeFont);
+}
+
+/* Path-style breadcrumbs: $ ~ / publication / index */
+.breadcrumb-container {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+.breadcrumb-container::before {
+  content: "$";
+  color: var(--tertiary);
+  margin-right: 0.5rem;
+}
+
+/* "$" prompt on section labels inside notes */
+article h2::before {
+  content: "$ ";
+  color: var(--tertiary);
+  font-family: var(--codeFont);
+}
+
+/* Status chips (tags such as status/draft and status/done) */
+.tags .tag-link {
+  font-family: var(--codeFont);
+  font-size: 0.8rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+}
+.tags .tag-link[href*="status/draft"] {
+  color: #ffb000;
+  border-color: #ffb000;
+  background: rgba(255, 176, 0, 0.08);
+}
+.tags .tag-link[href*="status/done"] {
+  color: var(--tertiary);
+  border-color: var(--tertiary);
+  background: color-mix(in srgb, var(--tertiary) 10%, transparent);
+}
+
+/* Code blocks: green left edge like a terminal pane */
+pre {
+  border: 1px solid var(--lightgray);
+  border-left: 3px solid var(--tertiary);
+}
+
+/* Table headers (used by the index tables) */
+table th {
+  font-family: var(--codeFont);
+  color: var(--secondary);
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
