@@ -18,6 +18,16 @@ This course introduces information assurance and security from careers and core 
 | M5 | [[publication/ias-1/m5-burp-suite\|Burp Suite Introduction]] | 8 |
 | M6 | [[publication/ias-1/m6-os-command-injection\|OS Command Injection (CWE-78)]] | 8 |
 
+## $ more lessons
+
+| Lesson notes | Key terms |
+| ------------ | --------- |
+| [[publication/ias-1/network-traffic-analysis\|Network Traffic Analysis]] | 16 |
+| [[publication/ias-1/path-traversal\|Path Traversal]] | 9 |
+| [[publication/ias-1/cross-site-scripting\|Cross-Site Scripting (XSS)]] | 8 |
+| [[publication/ias-1/sql-injection\|SQL Injection]] | 4 |
+| [[publication/ias-1/principles-of-data-networks\|Principles of Data Networks]] | 17 |
+
 ## $ labs
 
 - [[publication/labs/python-fundamentals|Python Fundamentals (Lab)]]

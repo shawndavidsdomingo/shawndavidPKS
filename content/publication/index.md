@@ -22,9 +22,9 @@ My Personal Knowledge System (PKS): an index-focused notebook for fast search, c
 
 ## $ concepts
 
-126 finished concept notes, each with a definition, syntax or usage, and a lab application where I have one. Browse them in the [[publication/az-index|A-Z Index]], the [[publication/glossary|Glossary]] or the [[publication/topic-map|Topic Map]].
+180 finished concept notes, each with a definition, syntax or usage, and a lab application where I have one. Browse them in the [[publication/az-index|A-Z Index]], the [[publication/glossary|Glossary]] or the [[publication/topic-map|Topic Map]].
 
-- Information Assurance and Security 1: 113 notes (security, cryptography, cloud, web security, Python basics)
+- Information Assurance and Security 1: 167 notes (security, cryptography, cloud, web security, networking, Python basics)
 - Information Management 1 (Lab): 5 notes (database objects in Db2)
 - SIA 1: 3 notes (Python)
 - OOP: 2 notes (Java)
@@ -32,7 +32,7 @@ My Personal Knowledge System (PKS): an index-focused notebook for fast search, c
 
 ## $ course notes
 
-- [[publication/ias-1/index|Information Assurance and Security 1]]: six modules of lecture notes with their key terms
+- [[publication/ias-1/index|Information Assurance and Security 1]]: six modules and five more lessons of lecture notes with their key terms
 
 ## $ labs
 
